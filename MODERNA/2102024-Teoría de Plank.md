@@ -1,0 +1,22 @@
+## Tareas 
+- Elementos sensibles a la radiación electromagnética.
+- MIE quien es ? .
+- Funciones de distribución .
+- Revisar que dice la ley de Doulonge petit.
+- Intensidad.
+- Realizar la integral de la energía media. 
+- efecto láser (L.A.S.E.R).
+- revisar series geométricas..
+- Encontrar la expresión en términos de Lambda.
+- Hacer gráficas para diferentes temperaturas.
+- Determinar la constante de Plank con el efecto fotoeléctrico 
+- Determinar la constante de Plank con Lineas espectrales. 
+- Explicar la teoría como el electrón es desprendido.(Posterior)
+	- Teoría de la foto emisión (Interacción con diferentes longitudes de onda)
+- Estudiar método voltimetro amperimetro.
+- Por que se conecta en serie el voltimetro ?
+- Método Amont Y aval.
+# Estadísticas cuánticas
+-Bose/Einstein (Masa).
+-Plank (fotones) Primera estadística cuántica, Revisada el día de hoy. 
+-Fermi/Dirac (Carga)

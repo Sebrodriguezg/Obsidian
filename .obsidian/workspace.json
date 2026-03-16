@@ -1,0 +1,253 @@
+{
+  "main": {
+    "id": "5ae0395ba8548903",
+    "type": "split",
+    "children": [
+      {
+        "id": "09628c202d5c94b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "143fa23515de40fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RRMHD/Correcciones Monografía.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Correcciones Monografía"
+            }
+          },
+          {
+            "id": "a0e4b49e72ef20db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "nanotecnología/Orden diapositivas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Orden diapositivas"
+            }
+          },
+          {
+            "id": "85f1539462cf90ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HPC/juas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "juas"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0f62a5bc573b32d2",
+    "type": "split",
+    "children": [
+      {
+        "id": "523c5b3db6775316",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "040ca950e59f16ed",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "20f031ff612b855e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "#",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "24285f468eefee9b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "07207377cf63d78f",
+    "type": "split",
+    "children": [
+      {
+        "id": "291a80ac3936cacc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a1b19766a5e09b24",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Seminario/Notes on Effective Scientific Writing.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Notes on Effective Scientific Writing"
+            }
+          },
+          {
+            "id": "d242625697578192",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Seminario/Notes on Effective Scientific Writing.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Notes on Effective Scientific Writing"
+            }
+          },
+          {
+            "id": "e3cfcb93e49fe551",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "db2ba54905a22b88",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Seminario/Notes on Effective Scientific Writing.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Notes on Effective Scientific Writing"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "obsidian-matrix:Obsidian Matrix": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
+    }
+  },
+  "active": "85f1539462cf90ab",
+  "lastOpenFiles": [
+    "HPC/juas.md",
+    "nanotecnología/Orden diapositivas.md",
+    "Capitulo/Methodos para financiar el capitulo..md",
+    "nanotecnología",
+    "HPC/Loop unrolling.md",
+    "HPC",
+    "Chamba3 empresas.md",
+    "RRMHD/Correcciones Monografía.md",
+    "losodioconsejo.md",
+    "Trabajo amor.md",
+    "Planes de Trabajo amorcito.md",
+    "Viajes Paola 2026 enero.md",
+    "POLITICA.md",
+    "RRMHD/NON_LINEAL.md",
+    "Pasted image 20260123183310.png",
+    "Pasted image 20260123183014.png",
+    "Pasted image 20260123182956.png",
+    "Pasted image 20260123182918.png",
+    "Pasted image 20260123182906.png",
+    "Review.md",
+    "Gion.md",
+    "tin.md",
+    "IPT/PLAN singin flame..md",
+    "cuantica/SIPN SUPERIOR..md",
+    "Guion.md",
+    "cuantica/quefalta?.md",
+    "cuantica/GAP..md",
+    "materiales/UV-VIS.md",
+    "Capitulo/Guion Black Body.md",
+    "cuantica/Final_Homework.md",
+    "compuestos.md",
+    "materiales/microscopia electronica.md",
+    "materiales/MEtalografía_Charla.md",
+    "Pasted image 20251123213851.png",
+    "Pasted image 20251117212516.png",
+    "Pasted image 20251113102854.png",
+    "Pasted image 20251113102729.png",
+    "Pasted image 20251113093506.png",
+    "Sin título.base",
+    "Sin título.canvas",
+    "MHD",
+    "Capitulo",
+    "Sin nombre 2",
+    "IPT/TIN-CAN-TELEPHONE",
+    "IPT",
+    "Ink/Drawing/2024.10.21 - 22.42pm.drawing",
+    "materiales"
+  ]
+}

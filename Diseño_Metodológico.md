@@ -1,0 +1,11 @@
+# Primer Semestre
+
+se llevará a cabo la $\textbf{formulación y preparación del modelo físico}$, así como la $\textbf{implementación computacional}$ necesaria para ejecutar simulaciones bajo el marco de la Magnetohidrodinámica Resistiva Relativista (RRMHD). Esta etapa incluye la revisión de las ecuaciones fundamentales del modelo, la definición de condiciones iniciales (perfil de velocidad, orientación del campo magnético, y valores de resistividad), y la validación del solucionador numérico disponible. A través de esta fase se comienza a cumplir el $\textbf{primer objetivo específico}$, que corresponde a la implementación del esquema numérico para simular flujos con cizalladura.
+
+Paralelamente, se desarrollarán scripts automatizados para gestionar múltiples simulaciones con distintas configuraciones, y se realizarán pruebas con tiempos de integración reducidos para garantizar estabilidad numérica y coherencia física.
+
+# Segundo Semestre
+
+En el  $\textbf{segundo semestre}$, el enfoque se centra en la $\textbf{ejecución extensiva de simulaciones}$ y el  $\textbf{análisis cuantitativo de los resultados}$. En esta fase se aplicarán variaciones sistemáticas en la resistividad y la orientación del campo magnético, con el fin de estudiar su influencia en la evolución de la inestabilidad. Estas simulaciones más largas permitirán observar la transición desde el régimen lineal hasta fases no lineales, incluyendo la formación de vorticidad y estructuras turbulentas. Con esto, se avanzará en los  $\textbf{objetivos específicos 2, 3 y 4}$ , correspondientes al análisis de la resistividad, el contraste de densidad (\prof{????}), y el efecto del campo magnético, respectivamente.
+
+Para cada conjunto de simulaciones, se extraerán variables globales como la energía cinética, la presión total, la vorticidad y la evolución temporal de las perturbaciones en la interfaz. Estos datos permitirán cuantificar la tasa de crecimiento de la inestabilidad, detectar patrones recurrentes, y valid\textbf{primer objetivo específico}ar las hipótesis planteadas. Finalmente, se sistematizarán los resultados en reportes gráficos y escritos que permitirán redactar el informe final del trabajo de grado y preparar presentaciones de tipo póster o exposición oral.
